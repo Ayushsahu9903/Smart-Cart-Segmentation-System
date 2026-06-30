@@ -1,0 +1,7 @@
+joblib==1.5.2
+kneed==0.8.6
+matplotlib==3.10.3
+numpy==2.3.1
+pandas==3.0.2
+scikit-learn==1.7.2
+seaborn==0.13.2
